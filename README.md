@@ -8,7 +8,7 @@ Welcome to the support page for **Little Moments - Baby Tracker**, the beautiful
 
 For questions, feedback, or support requests:
 
-**Email:** littlemomentsapp@gmail.com
+**Email:** sanchezthecoder@gmail.com
 
 We typically respond within 24-48 hours.
 
